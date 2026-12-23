@@ -1,10 +1,10 @@
+![CYB3RPUNK StP](images/banner.png)
+
 # CYB3RPUNK StP
 
 12 cyberpunk patterns for the Razmasynth Telewizor FR-4, a black-and-white video synth module for eurorack.
 
 By SPIKE the Percussionist ([@SPIKE-the-Percussionist](https://github.com/SPIKE-the-Percussionist)). Telewizor hardware and original firmware by [Razmasynth](#credits).
-
-![The title screen](images/title.png)
 
 **[How to install](#how-to-install)**
 
